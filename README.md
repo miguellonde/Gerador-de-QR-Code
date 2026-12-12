@@ -1,2 +1,2 @@
 # Gerador-de-QR-Code
-Um aplicativo de geração de QR Code feito totalmente em Python e com sua interface feita a mão em Tkinter.
+Esse foi um projeto final da matéria de programação e script em Python. Criamos uma interface gráfica com o Tkinter, biblioteca nativa do Windows e Linux. Toda a geração do QR Code foi feita a mão sem uso de bibliotecas prontas. Indo desde sua codificação à corretores de erro, até mesmo as penalidades de mascará.
